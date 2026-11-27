@@ -4,6 +4,9 @@ import App from "./App.jsx";
 import { AuthProvider } from "./context/AuthContext";
 
 import "./styles/globals.css";
+import { registerServiceWorker } from "./pwa/registerServiceWorker";
+
+registerServiceWorker();
 
 ReactDOM.createRoot(document.getElementById("root")).render(
   <React.StrictMode>

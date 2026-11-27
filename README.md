@@ -143,6 +143,10 @@ Conforme a maturidade do produto aumentar, poderão ser incorporados:
 
 Esses itens representam **direção futura**, não funcionalidades necessariamente existentes no estado atual.
 
+## PWA (Progressive Web App)
+
+O front-end possui uma implementação inicial de PWA: manifesto instalável, ícones, registro do Service Worker em produção e cache do shell/recursos estáticos. Recursos que dependem de API continuam exigindo conexão; respostas de API e dados de autenticação não são armazenados offline. Consulte [docs/pwa.md](docs/pwa.md) para a política de cache, limitações e validação.
+
 ## Como Executar
 
 ### Pré-requisitos
